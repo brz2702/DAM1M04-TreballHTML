@@ -209,8 +209,6 @@ p {
     opacity: 1;
   }
 }
-<<<<<<< Updated upstream
-=======
 
 .menu_toggle,
 .menu_button {
@@ -391,4 +389,4 @@ p {
 .anim_toggle:checked ~ .ones rect {
   animation-play-state: running;
 }
->>>>>>> Stashed changes
+}
