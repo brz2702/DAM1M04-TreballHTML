@@ -209,3 +209,186 @@ p {
     opacity: 1;
   }
 }
+<<<<<<< Updated upstream
+=======
+
+.menu_toggle,
+.menu_button {
+  display: none;
+}
+
+@media (max-width: 766.98px) {
+  nav {
+    position: relative;
+  }
+  
+  .nav_container {
+    padding: 0 16px;
+  }
+  
+  .menu_toggle {
+    display: block;
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+  }
+  
+  .menu_button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    cursor: pointer;
+  }
+  
+  .menu_toggle:focus-visible + .menu_button {
+    outline: 2px solid var(--roig);
+    outline-offset: 2px;
+  }
+
+  /*amb el span es dibuixen tres barres blanques*/
+  .menu_button span,
+  .menu_button span::before,
+  .menu_button span::after {
+    display: block;
+    width: 26px;
+    height: 3px;
+    background: var(--text);
+    border-radius: 2px;
+    transition: transform 0.25s ease, background-color 0.25s ease;
+  }
+
+  .menu_button span {
+    position: relative;
+  }
+
+  .menu_button span::before,
+  .menu_button span::after {
+    content: "";
+    position: absolute;
+    left: 0;
+  }
+  
+  /*marges que separen les barres blanques*/
+  .menu_button span::before {
+    top: -8px;
+  }
+  
+  .menu_button span::after  {
+    top: 8px;
+  }
+
+  /*les tres barres formen una creu mentre estigui obert el menu*/
+  .menu_toggle:checked + .menu_button span {
+    background-color: transparent;
+  }
+  
+  .menu_toggle:checked + .menu_button span::before {
+    transform: translateY(8px) rotate(45deg);
+  }
+  
+  .menu_toggle:checked + .menu_button span::after {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+  
+  /*nou format de la caixa dels links*/
+  .nav_links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: auto;
+    max-width: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    background: var(--fons-menu);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid var(--roig);
+  }
+
+  .menu_toggle:checked ~ .nav_links {
+    display: flex;
+  }
+
+  .nav_links > a {
+    padding: 16px 24px;
+    text-align: center;
+    border-bottom: 1px solid #ebece71a;
+  }
+
+  .hero {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+    margin: 16px;
+  }
+
+  .foto1 {
+    margin: 0;
+  }
+
+  .foto1 img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 320px;
+    object-fit: cover;
+  }
+
+  .text1 {
+    min-width: 0;
+  }
+
+  .text1 h2 {
+    margin: 0 0 8px;
+    font-size: 1.5rem;
+  }
+
+  .text1 ul {
+    margin: 0;
+    padding: 0;
+  }
+}
+
+/* Animació SVG i interruptor Hero*/
+.ones {
+  display: block;
+  margin-top: 20px;
+}
+
+.ones rect {
+  fill: var(--roig);
+  transform-box: fill-box;
+  transform-origin: bottom;
+  animation: ona 1s ease-in-out infinite alternate;
+  animation-play-state: paused;
+}
+
+.ones rect:nth-child(2) { animation-delay: 0.2s; }
+.ones rect:nth-child(3) { animation-delay: 0.4s; }
+.ones rect:nth-child(4) { animation-delay: 0.6s; }
+.ones rect:nth-child(5) { animation-delay: 0.8s; }
+
+@keyframes ona {
+  from { transform: scaleY(0.2); }
+  to   { transform: scaleY(1); }
+}
+
+.anim_toggle {
+  accent-color: var(--roig);
+}
+
+.text1 label {
+  color: var(--text);
+  cursor: pointer;
+}
+
+.anim_toggle:checked ~ .ones rect {
+  animation-play-state: running;
+}
+>>>>>>> Stashed changes
