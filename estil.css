@@ -459,3 +459,18 @@ footer {
   margin: 0;
   color: var(--gris);
 }
+
+
+.intro {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.intro h1 {
+  font-family: var(--font-Titulo);
+  color: var(--text);
+  text-align: center;
+}
