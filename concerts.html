@@ -3,7 +3,7 @@
    <head>
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1">
-      <title>concerts</title>
+      <title>musica</title>
       <link rel="stylesheet" href="estil.css">
       <link rel="preconnect" href="https://fonts.googleapis.com">
       <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,6 +35,86 @@
             </div>
         </nav>
     </header>
+    <main class="concerts">
+        <h1 class="titol">Concerts</h1>
+
+        <!-- els radios van abans dels filtres i la llista perquè funcioni el selector ~ -->
+        <input type="radio" name="filtre" id="f_tots" checked>
+        <input type="radio" name="filtre" id="f_propers">
+        <input type="radio" name="filtre" id="f_esgotats">
+
+        <div class="filtres">
+            <label for="f_tots">Tots</label>
+            <label for="f_propers">Pròxims</label>
+            <label for="f_esgotats">Esgotats</label>
+        </div>
+
+        <div class="llista">
+            <article class="concert passat esgotat">
+                <time datetime="2026-10-31">31 oct 2026</time>
+                <h3>Granada</h3>
+                <p>Palacio de Deportes</p>
+                <p class="estat">Esgotat</p>
+                <a href="#" class="boto">Consultar</a>
+            </article>
+
+            <article class="concert passat">
+                <time datetime="2026-11-21">21 nov 2026</time>
+                <h3>Cornellà</h3>
+                <p>Auditori de Cornellà</p>
+                <p class="estat">Concert acabat</p>
+                <a href="#" class="boto">Consultar</a>
+            </article>
+
+            <article class="concert proper esgotat">
+                <time datetime="2027-02-13">13 feb 2027</time>
+                <h3>Madrid</h3>
+                <p>Movistar Arena</p>
+                <p class="estat">Esgotat</p>
+                <a href="#" class="boto">Consultar</a>
+            </article>
+            
+            <article class="concert proper">
+                <time datetime="2027-03-06">6 mar 2027</time>
+                <h3>Sevilla</h3>
+                <p>FIBES</p>
+                <p class="estat">Entrades disponibles</p>
+                <a href="#" class="boto">Comprar entrades</a>
+            </article>
+
+            <article class="concert proper">
+                <time datetime="2027-03-20">20 mar 2027</time>
+                <h3>València</h3>
+                <p>Roig Arena</p>
+                <p class="estat">Últimes entrades</p>
+                <a href="#" class="boto">Comprar entrades</a>
+            </article>
+
+            <article class="concert proper">
+                <time datetime="2027-04-10">10 abr 2027</time>
+                <h3>Bilbao</h3>
+                <p>Bizkaia Arena BEC</p>
+                <p class="estat">Entrades disponibles</p>
+                <a href="#" class="boto">Comprar entrades</a>
+            </article>
+
+            <article class="concert proper esgotat">
+                <time datetime="2027-05-01">1 maig 2027</time>
+                <h3>Barcelona</h3>
+                <p>Palau Sant Jordi</p>
+                <p class="estat">Esgotat</p>
+                <a href="#" class="boto">Consultar</a>
+            </article>
+
+            <article class="concert proper">
+                <time datetime="2027-05-22">22 maig 2027</time>
+                <h3>Saragossa</h3>
+                <p>Pabellón Príncipe Felipe</p>
+                <p class="estat">Entrades disponibles</p>
+                <a href="#" class="boto">Comprar entrades</a>
+            </article>
+        </div>
+    </main>
     <footer>
         <div class="footer_container">
             <div class="social_media">
