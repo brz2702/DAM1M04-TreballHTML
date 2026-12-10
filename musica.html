@@ -35,6 +35,45 @@
             </div>
         </nav>
     </header>
+    <main class="concerts">
+        <h1 class="titol">Concerts</h1>
+
+        <!-- els radios van abans dels filtres i la llista perquè funcioni el selector ~ -->
+        <input type="radio" name="filtre" id="f_tots" checked>
+        <input type="radio" name="filtre" id="f_propers">
+        <input type="radio" name="filtre" id="f_esgotats">
+
+        <div class="filtres">
+            <label for="f_tots">Tots</label>
+            <label for="f_propers">Pròxims</label>
+            <label for="f_esgotats">Esgotats</label>
+        </div>
+
+        <div class="llista">
+            <article class="concert passat esgotat">
+                <time datetime="2026-10-31">31 oct 2026</time>
+                <h3>Granada</h3>
+                <p>Palacio de Deportes</p>
+                <p class="estat">Esgotat</p>
+                <a href="#" class="boto">Consultar</a>
+            </article>
+
+            <article class="concert passat">
+                <time datetime="2026-11-21">21 nov 2026</time>
+                <h3>Cornellà</h3>
+                <p>Auditori de Cornellà</p>
+                <p class="estat">Concert acabat</p>
+                <a href="#" class="boto">Consultar</a>
+            </article>
+
+            <article class="concert proper esgotat">
+                <time datetime="2027-02-13">13 feb 2027</time>
+                <h3>Madrid</h3>
+                <p>Movistar Arena</p>
+                <p class="estat">Esgotat</p>
+                <a href="#" class="boto">Consultar</a>
+            </article>
+    </main>
     <footer>
         <div class="footer_container">
             <div class="social_media">
